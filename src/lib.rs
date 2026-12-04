@@ -108,7 +108,7 @@ impl Oidc {
 
 impl TransportIdentifier for Oidc {
     fn mechanism(&self) -> Mechanism {
-        xcore::mechanism::oidc()
+        identify::mechanism::oidc()
     }
 
     fn identify(&self, arrival: &StreamArrival<'_>) -> Result<Option<Presented>, IdentifyError> {
